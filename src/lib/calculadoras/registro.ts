@@ -1,0 +1,1 @@
+export type CategoryId = 'Finanças' | 'Trabalho' | 'Conversores' | 'Dia-a-dia'
