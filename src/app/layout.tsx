@@ -5,7 +5,7 @@ import "./globals.css";
 
 const archivo = Archivo({
   subsets: ['latin'],
-  weight: ['700', '900'],
+  weight: ['900', '700'],
   variable: '--font-archivo',
 });
 

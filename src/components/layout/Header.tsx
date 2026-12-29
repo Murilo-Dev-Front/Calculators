@@ -14,7 +14,7 @@ export default function Header () {
         return null;
     }
      return (
-    <header className="border-b-[3px] border-tinta bg-papel">
+    <header className="border-b-A border-tinta bg-papel">
       <div className="mx-auto flex max-w-6xl items-center justify-between px-4 py-4">
         <Link
           href="/"
