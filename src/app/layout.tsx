@@ -27,7 +27,7 @@ export default function RootLayout({
 }) {
   return (
     <html lang="pt-BR" className={`${archivo.variable} ${hanken.variable}`}>
-      <body className="min-h-screen flex flex-col antialiased selection:bg-limao selection:text-tinta">
+      <body className="min-h-screen flex flex-col antialiased selection:bg-limao bg-paper selection:text-tinta">
         <Header/>
         {children}
       </body>
